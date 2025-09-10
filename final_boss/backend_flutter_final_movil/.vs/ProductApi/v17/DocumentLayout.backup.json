@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\profj\\Documents\\proyectofinalmovil\\backend_flutter_final_movil\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{57A098ED-AD0A-4989-A5E7-7BC80687427A}|ProductApi\\ProductApi.csproj|c:\\users\\profj\\documents\\proyectofinalmovil\\backend_flutter_final_movil\\productapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57A098ED-AD0A-4989-A5E7-7BC80687427A}|ProductApi\\ProductApi.csproj|solutionrelative:productapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57A098ED-AD0A-4989-A5E7-7BC80687427A}|ProductApi\\ProductApi.csproj|c:\\users\\profj\\documents\\proyectofinalmovil\\backend_flutter_final_movil\\productapi\\models\\requestproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57A098ED-AD0A-4989-A5E7-7BC80687427A}|ProductApi\\ProductApi.csproj|solutionrelative:productapi\\models\\requestproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57A098ED-AD0A-4989-A5E7-7BC80687427A}|ProductApi\\ProductApi.csproj|c:\\users\\profj\\documents\\proyectofinalmovil\\backend_flutter_final_movil\\productapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57A098ED-AD0A-4989-A5E7-7BC80687427A}|ProductApi\\ProductApi.csproj|solutionrelative:productapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57A098ED-AD0A-4989-A5E7-7BC80687427A}|ProductApi\\ProductApi.csproj|c:\\users\\profj\\documents\\proyectofinalmovil\\backend_flutter_final_movil\\productapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57A098ED-AD0A-4989-A5E7-7BC80687427A}|ProductApi\\ProductApi.csproj|solutionrelative:productapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\profj\\Documents\\proyectofinalmovil\\backend_flutter_final_movil\\ProductApi\\Program.cs",
+              "RelativeDocumentMoniker": "ProductApi\\Program.cs",
+              "ToolTip": "C:\\Users\\profj\\Documents\\proyectofinalmovil\\backend_flutter_final_movil\\ProductApi\\Program.cs",
+              "RelativeToolTip": "ProductApi\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwBYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T00:35:21.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\profj\\Documents\\proyectofinalmovil\\backend_flutter_final_movil\\ProductApi\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ProductApi\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\profj\\Documents\\proyectofinalmovil\\backend_flutter_final_movil\\ProductApi\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ProductApi\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T01:54:21.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RequestProduct.cs",
+              "DocumentMoniker": "C:\\Users\\profj\\Documents\\proyectofinalmovil\\backend_flutter_final_movil\\ProductApi\\Models\\RequestProduct.cs",
+              "RelativeDocumentMoniker": "ProductApi\\Models\\RequestProduct.cs",
+              "ToolTip": "C:\\Users\\profj\\Documents\\proyectofinalmovil\\backend_flutter_final_movil\\ProductApi\\Models\\RequestProduct.cs",
+              "RelativeToolTip": "ProductApi\\Models\\RequestProduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T01:54:12.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\profj\\Documents\\proyectofinalmovil\\backend_flutter_final_movil\\ProductApi\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ProductApi\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\profj\\Documents\\proyectofinalmovil\\backend_flutter_final_movil\\ProductApi\\Models\\Product.cs",
+              "RelativeToolTip": "ProductApi\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T01:54:14.53Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
